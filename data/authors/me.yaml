@@ -2,99 +2,77 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Alex Johnson
-  given: Alex
-  family: Johnson
-postnominals: []
+  display: Nicolas Cartier
+  given: Nicolas
+  family: Cartier
+postnominals:
+  - OSCP
 status:
-  icon: "💻"  # Emoji shown on avatar badge: 💻 developer, 🎨 designer, 🚀 startup, 🔬 researcher, 🎓 student
-role: Full-Stack Developer
-email: alex@example.com
+  icon: "🛡️"
+role: Freelance Pentester · OSCP · Senior Application Security Engineer
+email: nicolas@penbeast.fr
 bio: |
-  Full-stack developer with 5+ years of experience building scalable web applications.
-  Passionate about modern JavaScript, cloud architecture, and creating delightful user experiences.
+  Offensive security consultant and founder of Penbeast, providing penetration testing and cybersecurity advisory to organizations seeking to reduce real-world risk.
+  Experienced across web applications, APIs, Active Directory, enterprise infrastructures, and secure software development.
 
 affiliations:
-  - name: Tech Corp
-    url: https://techcorp.example.com
+  - name: Penbeast
+    url: https://penbeast.fr
 
 links:
-  - icon: at-symbol
-    url: mailto:alex@example.com
-    label: E-mail Me
-  - icon: brands/github
-    url: https://github.com/alexjohnson
   - icon: brands/linkedin
-    url: https://www.linkedin.com/in/alexjohnson/
-  - icon: brands/x
-    url: https://x.com/alexjohnson
+    url: https://www.linkedin.com/in/nicolas-cartier01/
+    label: LinkedIn
 
 interests:
-  - Web Development
-  - Cloud Architecture
-  - Open Source
-  - Developer Experience
+  - Offensive Security
+  - Web Application Security
+  - Infrastructure Security
+  - Cloud Security
 
 education:
-  - degree: B.S. Computer Science
-    institution: State University
-    start: 2015-09-01
-    end: 2019-05-31
-    summary: |
-      Focus on software engineering and distributed systems.
-      Senior project on distributed caching systems.
-    button:
-      text: View Project
-      url: https://github.com/alexjohnson/senior-project
-      icon: brands/github
+  - degree: Master's degree, Computer and Information Systems Security / Information Assurance
+    institution: Stockholm University
+    start: 2018-01-01
+    end: 2019-12-31
+    summary: "Information security and information assurance studies."
 
 experience:
-  - role: Senior Software Engineer
-    org: Tech Corp
-    start: 2023-01-01
+  - role: Founder & CEO
+    org: Penbeast
+    start: 2025-01-01
     summary: |
-      Lead development of microservices architecture serving 1M+ users.
-      Improved API response time by 40% through optimization.
-      Mentored team of 5 junior developers.
-  - role: Full-Stack Developer
-    org: Startup Inc
-    start: 2021-06-01
-    end: 2022-12-31
+      Offensive security consulting, web and API penetration testing, Active Directory assessments, vulnerability management, and remediation support.
+  - role: Senior Application Security Engineer
+    org: Accor
+    start: 2022-09-01
     summary: |
-      Built and deployed 3 production applications from scratch.
-      Implemented CI/CD pipeline reducing deployment time by 60%.
-      Led migration from monolith to microservices architecture.
-  - role: Junior Developer
-    org: Web Agency
-    start: 2020-01-01
-    end: 2021-05-31
+      Application and infrastructure security assessments, secure code review, threat modeling, retesting, and security integration across engineering teams.
+  - role: Penetration Tester
+    org: CGI Business Consulting
+    start: 2020-03-01
+    end: 2021-10-31
     summary: |
-      Developed client websites using React and modern web technologies.
-      Participated in code reviews and agile ceremonies.
+      Web and API assessments for business-critical systems, security reporting, stakeholder management, and remediation coordination.
 
 skills:
-  - name: Development
+  - name: Offensive Security
     items:
-      - label: TypeScript
+      - label: Web Application Pentesting
         level: 5
-      - label: React
+      - label: Infrastructure Assessment
         level: 5
-      - label: Node.js
+      - label: API Security Testing
         level: 5
-      - label: Python
+      - label: Cloud Security
         level: 4
-  - name: DevOps
-    items:
-      - label: Docker
-        level: 4
-      - label: AWS
-        level: 4
-      - label: CI/CD
-        level: 5
 
 languages:
   - name: English
     level: 5
-    label: Native
+    label: Professional
 
-awards: []
+awards:
+  - title: OffSec Certified Professional (OSCP)
+    awarder: OffSec
+    date: 2024-10-01
